@@ -1,0 +1,30 @@
+# Archivos locales y SDK
+local.properties
+
+# Carpetas de compilación y caché
+.gradle/
+/build
+app/build/
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE
+*.iml
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/navEditorResultStates.json
+.idea/assetWizardSettings.xml
+.idea/shelf/
+
+# Artefactos y sistema operativo
+*.apk
+*.aab
+*.ap_
+.DS_Store
+Thumbs.db
+
